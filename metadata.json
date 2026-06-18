@@ -1,0 +1,6 @@
+{
+  "name": "Trong & Lam Game Connect",
+  "description": "Ứng dụng hẹn chơi game và chat thời gian thực giữa hai bạn Trọng và Lâm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
